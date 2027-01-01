@@ -1,0 +1,31 @@
+{
+  "name": "bili-frame-mcp",
+  "version": "0.1.0",
+  "description": "MCP stdio server that extracts Bilibili video frames with yt-dlp and ffmpeg and returns them directly as MCP image blocks to the calling model, with optional Bilibili subtitles.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./server.mjs",
+  "bin": {
+    "bili-frame-mcp": "./server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {},
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "bilibili",
+    "video",
+    "frames",
+    "yt-dlp",
+    "ffmpeg"
+  ],
+  "files": [
+    "server.mjs",
+    "lib/"
+  ]
+}
